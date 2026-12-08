@@ -1,0 +1,25 @@
+{
+ "name": "Boletines EM Vespertino",
+ "short_name": "Boletines EM",
+ "description": "Calificaciones del Liceo Vespertino Esteban Martínez para las familias.",
+ "lang": "es",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f4f6fb",
+ "theme_color": "#0f2a6b",
+ "icons": [
+  {
+   "src": "icono.png",
+   "sizes": "192x192 512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icono.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
